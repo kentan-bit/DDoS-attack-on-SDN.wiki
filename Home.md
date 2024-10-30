@@ -68,7 +68,7 @@ onos> app activate org.onosproject.openflow
 ```
 
 4. Open web browser to log in into GUI
-http://localhost:8181/onos/ui
+http://localhost:8181/onos/ui or http://<host IP>:8181/onos/ui
 ```
 username: onos 
 password: rocks
