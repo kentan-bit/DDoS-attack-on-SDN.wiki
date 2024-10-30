@@ -1,5 +1,6 @@
 [Software-Defined Network (SDN)](https://opennetworking.org/sdn-definition/) is a modern approach to network management that separates the control plane (which determines how data is forwarded) from the data plane (which actually forwards data). Traditionally, network devices like routers and switches handle both planes, making networks complex and challenging to manage at scale. SDN introduces a centralized controller that dynamically manages the network through software, allowing administrators to program and configure the network from a central point.
-![image](https://github.com/user-attachments/assets/b30dd449-7b58-4c2c-afe8-bdf170336e90)
+![image](https://atmecs.com/wp-content/uploads/2022/07/SDN.png)
+Image from: [ATMECS - Software Defined Networking](https://atmecs.com/software-defined-networking-sdn/)
 
 With SDN, networks become more flexible, responsive, and efficient, supporting rapid changes and automated configurations. This approach is particularly beneficial in environments like data centers, cloud services, and large enterprise networks, as it allows for dynamic load balancing, improved resource utilization, and enhanced security through real-time control. SDN plays a key role in modern networking, fostering innovation and enabling faster adaptation to evolving network demands.
 
