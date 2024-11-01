@@ -8,16 +8,16 @@ The system specifications that we used for this project are:
 
 Based on [ONOS FAQs page](https://wiki.onosproject.org/display/ONOS12/FAQs#FAQs-WhichplatformsandJavaversionsdoesONOSsupport?), it is clarified that ONOS supports Ubuntu and OS X. For this project, we have tried several different version of Ubuntu which are version 20.04, 22.04, 23.04, and 24.04. Below are the description of our experience while using the versions:
 
-##20.04
+## 20.04
 
-##22.04
+## 22.04
 
-##23.04
+## 23.04
 
-##24.04
+## 24.04
 
-#Installation
+# Installation
 
-#Run ONOS
+# Run ONOS
 
-#Re-run ONOS
+# Re-run ONOS
